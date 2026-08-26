@@ -121,7 +121,7 @@ Prompt 14
 That error is fixed and the application is running further now. Please don't rewrite the working code. Check the next runtime or UI issue and fix only what is necessary.
 
 Prompt 15
-I'm getting this error: [paste exact error]. Please first explain the root cause in simple terms, identify the exact file and line involved, and then provide the smallest safe fix. Don't modify unrelated files.
+I'm getting this error: Failed to resolve import "./App.css" from "src/App.jsx". Does the file exist? . Please first explain the root cause in simple terms, identify the exact file and line involved, and then provide the smallest safe fix. Don't modify unrelated files.
 
 Prompt 16
 The application is running, but I want to make sure there are no hidden issues before submission. Please inspect the current implementation for broken imports, undefined variables, incorrect exports, CSS import problems, and runtime errors. Fix only genuine problems and don't change the architecture unnecessarily.
